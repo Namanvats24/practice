@@ -1,0 +1,28 @@
+.circle{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: lightblue;
+    margin: 30px auto;
+}
+.rectangle{
+    width: 250px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 5%;
+    margin: 30px auto;
+}
+.triangle{
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-bottom: 100px solid red;
+    margin: 30px auto;
+}
+.label{
+    text-align: center;
+    text-decoration: underline;
+    margin-bottom: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}

@@ -1,0 +1,22 @@
+body{
+    background-color: lightgray;
+}
+h3{
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: underline;
+}
+p{
+    color: whitesmoke;
+    font-style: normal;
+    line-height: 1.6;
+    padding: 15px;
+}
+.box{
+    background-color: antiquewhite;
+    border: 3px solid black;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    padding: 15px;
+}
