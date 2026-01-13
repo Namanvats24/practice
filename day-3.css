@@ -1,0 +1,52 @@
+.japan{
+    height: 200px;
+    width: 300px;
+    background-color: antiquewhite;
+    margin: 70px auto;
+    position: relative;
+    border: 2px black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+.red-circle{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: red;
+    position: absolute;
+}
+.label{
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.india{
+    width: 300px;
+    height: 200px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+.orange{
+    flex: 1;
+    background-color:  #FF9933;
+}
+.white{
+   flex: 1;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}.ashoka{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: navy;
+}
+.green{
+  flex: 1;
+    background-color: green;
+}
