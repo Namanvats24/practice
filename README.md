@@ -29,3 +29,6 @@ Other practice:
 	•	Adding labels under shapes
 
 Files: shapes.html, abs.css
+
+Day-3 I made the flag of india and japan and here the files of that 
+Files: day-3.html and day-3.css
