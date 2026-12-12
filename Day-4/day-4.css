@@ -1,0 +1,38 @@
+body {
+    background-color: blanchedalmond;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+   background-color: whitesmoke;
+   width: 360px;
+   border-radius: 12px;
+   padding: 20px;  
+   position: relative;
+}
+.card h3 {
+    margin: 0 0 10px;
+}
+.card p {
+    margin: 0;
+    color: #555;
+}
+.time{
+    font-size: medium;
+    color: #999;
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+}
+.dot{
+    width: 10px;
+    height: 10px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    left: 15px;
+    top: 15px;
+}
