@@ -1,0 +1,15 @@
+.topLink{
+    color: grey;
+    cursor: pointer;
+    padding-left: 15px;
+}
+.image-box{
+    display: flex;
+    justify-content: end;
+    padding-right: 200px;
+    margin-top: 60px;
+}
+.image-box img{
+    width: 500px;
+    border-radius: 12px;
+}
