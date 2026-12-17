@@ -1,261 +1,166 @@
 
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:bd93f9,100:ff79c6&height=220&section=header&text=Frontend%20Practice&fontSize=45&fontColor=f8f8f2&animation=fadeIn&fontAlignY=38&desc=Learn%20%7C%20Build%20%7C%20Improve&descAlignY=60" width="100%"/>
+# 💻 Frontend Development Practice
 
-<!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Frontend+Development+Journey;HTML+%7C+CSS+%7C+JavaScript;From+Beginner+to+Advanced;Learning+by+Building" />
+**A collection of hands-on frontend development exercises, mini-projects, and coding challenges using HTML, CSS, and JavaScript. This repository documents my learning journey from fundamental concepts to interactive web applications.**
 
 <br>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-![Status](https://img.shields.io/badge/Status-In_Progress-50fa7b?style=flat-square)
-![GitHub stars](https://img.shields.io/github/stars/Namanvats24/practice?style=flat-square&color=bd93f9)
-![GitHub last commit](https://img.shields.io/github/last-commit/Namanvats24/practice?style=flat-square&color=ff79c6)
-![Repo Size](https://img.shields.io/github/repo-size/Namanvats24/practice?style=flat-square&color=8be9fd)
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 
 </div>
 
 ---
 
-## 📖 About the Repository
+## 📖 About
 
-This repository documents my frontend development journey through hands-on practice, coding exercises, and mini-projects.
+This repository contains my personal frontend development practice, including daily coding exercises, mini-projects, and college practical assignments.
 
-The main objective is to strengthen my understanding of HTML, CSS, and JavaScript by building projects that gradually progress from basic concepts to more advanced frontend development.
+The goal is to strengthen my understanding of web development fundamentals through practical implementation, improve problem-solving skills, and gradually build more interactive and responsive web applications.
 
-Rather than just following tutorials, I aim to apply what I learn through practical implementation and consistent coding.
+## ✨ Features
 
----
+- Hands-on HTML, CSS, and JavaScript exercises
+- Day-wise frontend development practice
+- CSS shapes, layouts, and styling
+- Personal introduction webpage
+- Country flag designs using CSS
+- JavaScript DOM manipulation
+- Todo application practice
+- College web development assignments
+- Beginner-friendly code and project structure
 
-## 🚀 Projects and Practice
+## 📚 Projects and Exercises
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| Day 1 – About Me Page | A simple personal introduction webpage | HTML, CSS |
-| Day 2 – CSS Shapes | Circle, rectangle, and triangle using CSS | HTML, CSS |
-| Day 3 – Country Flags | Recreation of Indian and Japanese flags | HTML, CSS |
-| [Day 4](./Day-4) | Frontend practice exercises | Frontend |
-| [Day 5](./Day-5) | Additional frontend practice | Frontend |
-| [Todo DOM](./todo%20dom) | Todo and DOM manipulation practice | JavaScript, HTML, CSS |
-| [VS Code](./vs%20code) | Frontend development practice files | Frontend |
-| [College Practice](./clg%20practice) | Academic coding and practical exercises | Web Development |
+| Project | Description |
+|:--|:--|
+| Day 1 | Personal introduction webpage using HTML and CSS |
+| CSS Shapes | Creating geometric shapes using CSS |
+| Day 3 | Designing country flags using HTML and CSS |
+| Day 4 | Frontend development exercises |
+| Day 5 | Additional frontend practice |
+| Todo DOM | Todo application and JavaScript DOM manipulation |
+| College Practice | Academic coding and web development exercises |
+| VS Code Practice | Additional development and coding exercises |
 
----
+## 🛠️ Tech Stack
 
-## 💻 Project Highlights
+| Component | Technology |
+|:--|:--|
+| Structure | HTML5 |
+| Styling | CSS3 |
+| Interactivity | JavaScript |
+| Code Editor | Visual Studio Code |
+| Version Control | Git |
+| Repository Hosting | GitHub |
 
-### Day 1 – About Me Page
-
-A basic personal webpage created to understand HTML structure and CSS styling.
-
-**Concepts practiced:**
-
-- HTML elements and semantic structure
-- Google Fonts
-- Text alignment and typography
-- Margin and padding
-- Background colors
-- Borders and box shadows
-
-### Day 2 – CSS Shapes
-
-Creating geometric shapes without using external images.
-
-**Concepts practiced:**
-
-- CSS box model
-- Border radius
-- CSS borders
-- Element positioning
-- Circles, rectangles, and triangles
-
-### Day 3 – Country Flags
-
-Recreating the national flags of India and Japan using HTML and CSS.
-
-**Concepts practiced:**
-
-- CSS positioning
-- Layout design
-- Color combinations
-- Element alignment
-- Geometric shapes
-
-### Todo DOM
-
-Practice focused on understanding JavaScript and interacting with HTML elements through the Document Object Model.
-
----
-
-## 🛠️ Technologies and Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,vscode,git,github&theme=dark" />
-
-</div>
-
-| Technology | Purpose |
-| :--- | :--- |
-| HTML5 | Webpage structure |
-| CSS3 | Styling and layout |
-| JavaScript | Logic and interactivity |
-| VS Code | Code editor |
-| Git | Version control |
-| GitHub | Source code management |
-
----
-
-## 📂 Repository Structure
+## 📁 Project Structure
 
 ```text
 practice/
-│
-├── Day-4/
-├── Day-5/
-├── clg practice/
-├── todo dom/
-├── vs code/
-│
-├── abs.html
-├── abs.css
-├── day-1.html
-├── day-3.html
-├── day-3.css
-├── index.html
-├── style.css
+├── Day-4/             # Day 4 practice exercises
+├── Day-5/             # Day 5 practice exercises
+├── clg practice/      # College practical assignments
+├── todo dom/          # JavaScript DOM practice
+├── vs code/           # Additional coding exercises
+├── abs.html           # HTML practice
+├── abs.css            # CSS practice
+├── day-1.html         # Personal introduction page
+├── day-3.html         # Day 3 HTML exercise
+├── day-3.css          # Day 3 CSS styling
+├── index.html         # Main HTML file
+├── style.css          # Main stylesheet
 └── README.md
 ```
 
----
+## 💻 Run Locally
 
-## ⚙️ Getting Started
+Requires a modern web browser and optionally Visual Studio Code.
 
-### 1. Clone the repository
+### Clone the repository
 
 ```bash
 git clone https://github.com/Namanvats24/practice.git
-```
-
-### 2. Navigate to the project directory
-
-```bash
 cd practice
 ```
 
-### 3. Open in VS Code
+### Open in VS Code
 
 ```bash
 code .
 ```
 
-### 4. Run the project
+### Run the project
 
-- Open the desired HTML file in your browser.
-- Alternatively, install the Live Server extension in VS Code.
-- Right-click the HTML file and select **Open with Live Server**.
+1. Navigate to the desired project or exercise.
+2. Open the HTML file directly in your browser.
+3. Alternatively, install the **Live Server** extension in VS Code.
+4. Right-click the HTML file and select **Open with Live Server**.
 
----
+Most basic HTML, CSS, and JavaScript exercises do not require additional dependencies.
 
-## 🎯 Learning Roadmap
+## 🎯 Learning Objectives
 
-### HTML & CSS
+### HTML
 
-- [x] HTML fundamentals
-- [x] CSS fundamentals
-- [x] Typography and colors
-- [x] CSS box model
-- [x] CSS shapes
-- [ ] Advanced Flexbox
-- [ ] CSS Grid
-- [ ] Responsive web design
-- [ ] CSS animations and transitions
+- Semantic HTML elements
+- Forms and input elements
+- Webpage structure
+- Images, links, and tables
+
+### CSS
+
+- Selectors and properties
+- Box model
+- Positioning and alignment
+- Flexbox and Grid
+- Responsive web design
+- Animations and transitions
 
 ### JavaScript
 
-- [ ] JavaScript fundamentals
-- [ ] Arrays and objects
-- [ ] Functions and events
-- [ ] DOM manipulation
-- [ ] Local storage
-- [ ] Asynchronous JavaScript
-- [ ] API integration
+- Variables and data types
+- Functions and control statements
+- Arrays and objects
+- DOM manipulation
+- Event handling
+- Interactive web applications
 
-### Advanced Frontend
+## 🚀 Future Improvements
 
-- [ ] React.js
-- [ ] Tailwind CSS
-- [ ] Interactive web applications
-- [ ] Website optimization
-- [ ] Full-stack integration
+- Build more responsive web applications
+- Add advanced JavaScript projects
+- Implement REST API integration
+- Explore React.js and Tailwind CSS
+- Improve UI/UX design skills
+- Build full-stack web applications
+- Integrate AI features into web projects
 
----
+## ⚠️ Note
 
-## 📈 Future Plans
-
-- Build more interactive frontend projects.
-- Create responsive and mobile-friendly websites.
-- Improve UI/UX design skills.
-- Develop applications using React.js.
-- Integrate REST APIs into frontend applications.
-- Explore AI-powered web applications.
-- Maintain consistent development practice.
-
----
+- This repository is intended for learning and practice.
+- Some projects may be incomplete or under development.
+- The repository will be updated as I continue learning new technologies and building projects.
 
 ## 🤝 Contributions
 
-This repository is primarily intended for personal learning and practice.
+Suggestions, feedback, and improvements are always welcome.
 
-However, suggestions, feedback, and improvements are always welcome.
+Feel free to fork this repository, open an issue, or submit a pull request.
 
-Feel free to fork this repository or open an issue.
+## 👤 Author
 
----
+**Naman Vats**
 
-## 👨‍💻 Author
-
-<div align="center">
-
-<img src="https://github.com/Namanvats24.png" width="110" style="border-radius:50%;" />
-
-### Naman Vats
-
-**Computer Science Student | AI/ML Enthusiast | Developer**
-
-Passionate about Artificial Intelligence, Machine Learning,
-Web Development, and building real-world applications.
-
-<br>
-
-<a href="https://github.com/Namanvats24">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/naman-vats-191954340/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://naman-vats-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-bd93f9?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Namanvats24-bd93f9?style=flat-square&logo=github&logoColor=white&labelColor=282a36)](https://github.com/Namanvats24)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Naman_Vats-ff79c6?style=flat-square&logo=linkedin&logoColor=white&labelColor=282a36)](https://www.linkedin.com/in/naman-vats-191954340)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Naman_Vats-8be9fd?style=flat-square&logo=vercel&logoColor=white&labelColor=282a36)](https://naman-vats-portfolio.vercel.app/)
 
 ---
 
-<div align="center">
-
-### ⭐ If you find this repository helpful, consider giving it a star!
-
-**Learn consistently. Build practically. Improve continuously.**
-
-![Visitors](https://komarev.com/ghpvc/?username=Namanvats24-practice&label=Visitors&color=bd93f9&style=flat-square)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:282a36,50:bd93f9,100:ff79c6&height=120&section=footer" width="100%"/>
-
-</div>
+<p align="center">⭐ If you like this repository, give it a star! ⭐</p>
